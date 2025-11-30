@@ -161,9 +161,9 @@ let x6 = 8;
 let min = Math.min(x4, x5, x6);
 let max = Math.max(x4, x5, x6);
 
-if (x4 !== min && x4 !== max) {
+if (x4 != min && x4 != max) {
   console.log("O'rtancha son:", x4);
-} else if (x5 !== min && x5 !== max) {
+} else if (x5 != min && x5 != max) {
   console.log("O'rtancha son:", x5);
 } else {
   console.log("O'rtancha son:", x6);
@@ -176,7 +176,6 @@ let x9 = 8;
 let kichik = Math.min(x7, x8, x9);
 let katta = Math.max(x7, x8, x9);
 console.log("Eng kichik son:", kichik, "Eng katta son:", katta);
-
 
 // 15-masala
 let z1 = 10;
@@ -194,3 +193,63 @@ let sum = z1 + z2 + z3 - minn;
 console.log("2 ta eng katta son yig'indisi:", sum);
 
 // 16-masala
+let A3 = 1;
+let B3 = 2;
+let C3 = 3;
+
+if (A3 < B3 && B3 < C3) {
+  console.log("3 ta son ikkilangani: ", (A3 + B3 + C3) * 2);
+} else {
+  A3 = A3 * -1;
+  B3 = B3 * -1;
+  C3 = C3 * -1;
+  console.log("Sonlar: ", A3, B3, C3);
+}
+
+// 17-masala
+let A4 = 9;
+let B4 = 6;
+let C4 = 8;
+
+if ((A4 < B4 && B4 < C4) || (A4 > B4 && B4 > C4)) {
+  console.log("3 ta son ikkilangani: ", (A4 + B4 + C4) * 2);
+} else {
+  A4 = A4 * -1;
+  B4 = B4 * -1;
+  C4 = C4 * -1;
+  console.log("Sonlar: ", A4, B4, C4);
+}
+
+// 18-masala
+A5 = 5;
+B5 = 15;
+C5 = 15;
+
+if (B5 == C5) {
+  console.log("Tartib raqami 1:", A5);
+} else if (A5 == C5) {
+  console.log("Tartib raqami 2:", B5);
+} else if (A5 == B5) {
+  console.log("Tartib raqami 3:", C5);
+} else {
+  console.log("Hech biri teng emas");
+}
+
+// 19-masala
+let A6 = 20;
+let B6 = 20;
+let C6 = 20;
+let D6 = 40;
+if (A6 == B6 && A6 == C6 && A6 == D6) {
+  console.log("Barcha sonlar teng");
+} else if (B6 == C6 && C6 == D6) {
+  console.log("Tartib raqami 1:",A6 );
+} else if (A6 == C6 && C6 == D6) {
+  console.log("Tartib raqami 2:",B6 );  
+} else if (A6 == B6 && B6 == D6) {
+  console.log("Tartib raqami 3:",C6 );
+} else if (A6 == B6 && B6 == C6) {
+  console.log("Tartib raqami 4:",D6 );  
+} else {
+  console.log("Hech biri teng emas");
+}
